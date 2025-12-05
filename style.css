@@ -1,0 +1,160 @@
+/* --- 1. RÉINITIALISATION ET UTILITAIRES --- */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Le conteneur reste essentiel pour centrer le contenu */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- 2. EN-TÊTE (HEADER) --- */
+
+.header {
+    background-color: white; 
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+    /* On utilise position: sticky pour qu'il reste en haut en défilant */
+    position: sticky; 
+    top: 0;
+    z-index: 100; /* Assure qu'il est au-dessus du reste du contenu */
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5em;
+    color: #f06; /* Rose/magenta du logo */
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px;
+}
+
+.menu li {
+    color: #555;
+}
+
+.cta-header {
+    background-color: #f06; /* Bouton rose */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: default;
+    font-weight: bold;
+}
+
+/* --- 3. BLOC HÉROS (SECTION BLEUE) --- */
+
+.hero-section {
+    background-color: #0c1a4e; /* Le bleu très foncé de l'image */
+    color: white;
+    /* Une hauteur MINIMALE importante pour qu'il prenne de la place */
+    min-height: 700px; 
+    padding: 80px 0;
+}
+
+.hero-content {
+    display: flex; /* Pour mettre le texte à gauche et l'image à droite */
+    gap: 50px;
+    align-items: center; /* Aligner verticalement au centre */
+}
+
+.text-side {
+    flex: 1; /* Prend la moitié de l'espace */
+    max-width: 60%;
+}
+
+.visual-side {
+    flex: 1; /* Prend l'autre moitié */
+    max-width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.breadcrumb {
+    font-size: 0.8em;
+    opacity: 0.8;
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    line-height: 1.1;
+    font-weight: 900;
+}
+
+.hero-section h2 {
+    font-size: 1.5em;
+    font-weight: normal;
+    margin-bottom: 30px;
+    color: #f06; /* Sous-titre en rose pour contraste */
+}
+
+.description {
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* Placeholders pour l'image */
+.image-placeholder {
+    width: 350px;
+    height: 350px;
+    background-color: rgba(255, 255, 255, 0.1); /* Carré gris clair transparent */
+    border-radius: 50%; /* Rond pour simuler la forme de l'image */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9em;
+    text-align: center;
+    border: 3px dashed rgba(255, 255, 255, 0.3);
+}
+
+/* --- 4. BOUTONS D'ACTION (CTA) --- */
+
+.buttons button {
+    padding: 15px 30px;
+    border: 2px solid;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: default;
+    margin-right: 15px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary {
+    /* Bouton Rose (Être rappelé) */
+    background-color: #f06;
+    color: white;
+    border-color: #f06;
+}
+
+.btn-secondary {
+    /* Bouton Bleu avec bordure (Obtenir le programme) */
+    background-color: transparent;
+    color: white;
+    border-color: white;
+}
+
+/* --- 5. SECTION SUIVANTE (BLANCHE) --- */
+
+.content-section {
+    background-color: white;
+    padding: 60px 0;
+}
